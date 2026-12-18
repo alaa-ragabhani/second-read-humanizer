@@ -1,9 +1,9 @@
 ---
-name: humanize-writing
+name: second-read-humanizer
 description: "Strip AI tells from any draft, or review existing text and score how machine-written it reads. Use when drafting or editing prose, or when asked to humanize, de-AI, or check whether something sounds like ChatGPT."
 ---
 
-# Humanize writing
+# Second read humanizer
 
 Applies to prose meant for a human reader: reports, emails, LinkedIn and social posts, concept notes, abstracts, slide text, documentation. Not to code, data, or direct quotation.
 

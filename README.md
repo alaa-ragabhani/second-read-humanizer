@@ -18,7 +18,7 @@ In Claude Code:
 /plugin marketplace add alaa-ragabhani/second-read-humanizer
 ```
 
-Or download this repository and copy `skills/humanize-writing/` into `~/.claude/skills/`.
+Or download this repository and copy `skills/second-read-humanizer/` into `~/.claude/skills/`.
 
 ## Source
 
